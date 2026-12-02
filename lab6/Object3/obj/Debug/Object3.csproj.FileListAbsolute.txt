@@ -1,0 +1,14 @@
+C:\Users\777\source\repos\Object3\bin\Debug\Object3.exe.config
+C:\Users\777\source\repos\Object3\bin\Debug\Object3.exe
+C:\Users\777\source\repos\Object3\bin\Debug\Object3.pdb
+C:\Users\777\source\repos\Object3\obj\Debug\Object3.csproj.AssemblyReference.cache
+C:\Users\777\source\repos\Object3\obj\Debug\Object3.Properties.Resources.resources
+C:\Users\777\source\repos\Object3\obj\Debug\Object3.csproj.GenerateResource.cache
+C:\Users\777\source\repos\Object3\obj\Debug\Object3.csproj.CoreCompileInputs.cache
+C:\Users\777\source\repos\Object3\obj\Debug\Object3.exe
+C:\Users\777\source\repos\Object3\obj\Debug\Object3.pdb
+C:\Users\777\source\repos\Object3\obj\Debug\Object3.exe.config
+C:\Users\777\source\repos\Object3\obj\Debug\Object3.Object3.resources
+C:\Users\User\Downloads\Object3\obj\Debug\Object3.csproj.AssemblyReference.cache
+C:\Users\User\Downloads\Object3\obj\Debug\Object3.exe
+C:\Users\User\Downloads\Object3\obj\Debug\Object3.pdb
