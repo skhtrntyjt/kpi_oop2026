@@ -34,5 +34,13 @@ namespace Lab6
             Process.Start(@"Object2.exe");
             Process.Start(@"Object3.exe");
         }
+           private void Form1_FormClosing(object sender, FormClosingEventArgs e)
+   {
+       foreach (Process p in Process.GetProcessesByName("Object2"))
+           p.Kill();
+
+       foreach (Process p in Process.GetProcessesByName("Object3"))
+           p.Kill();
+   }
     }
 }
